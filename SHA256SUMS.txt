@@ -1,0 +1,2 @@
+89266e32cbf7f02b4848f38b8924d24bc84dda64ea5e5b9a63cfe467ebe477df  ScreenBridge-1.3.1-macOS-arm64.zip
+96c6c8cd6544b229bc15be355de97f25de0df8f244c2a65ff49ee35efbd6b15d  ScreenBridge-1.3.1-Windows-x64.zip
