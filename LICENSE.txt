@@ -1,0 +1,28 @@
+屏桥 ScreenBridge 个人非商业使用许可
+Copyright © 2026 xzhan6004. 保留所有权利。
+
+1. 个人使用
+权利人免费允许自然人在本人使用的设备上下载、安装、运行本软件，并为个人备份制作必要副本。仅限个人、非商业用途。
+
+2. 商用与分发
+未经权利人另行书面授权，不得将本软件用于商业经营、单位办公、收费服务或为客户完成有偿工作。不得销售、出租、转许可、捆绑分发、镜像托管或重新发布安装包或修改版。欢迎分享官方发布页链接。
+
+3. 权利边界
+本许可仅涵盖随附的屏桥应用和安装包，不授予源代码、商标或品牌使用许可。请保留版权和许可声明。第三方组件适用各自的许可。适用法律明确保障且不可排除的权利不受影响。
+
+4. 使用风险
+软件按现状提供。在法律允许的范围内，权利人不作额外担保。请仅连接可信设备，自行核对文件和权限，并在处理敏感信息前暂停共享。不同意本许可时，请勿安装或使用。
+
+ScreenBridge Personal Noncommercial Use License
+
+1. Personal use
+The rights holder permits individuals to download, install and run the software free of charge on devices they personally use and to make necessary personal backup copies. Use is limited to personal, noncommercial purposes.
+
+2. Commercial use and distribution
+Separate written permission is required for commercial activity, organizational work, paid services or paid client work. Without such permission, you may not sell, rent, sublicense, bundle, mirror or redistribute the installers or modified versions. You may share the official release page link.
+
+3. Scope
+This license covers only the accompanying ScreenBridge application and installers. It grants no license to source code, trademarks or branding. Retain copyright and license notices. Third-party components remain subject to their own terms. Rights that cannot be excluded under applicable law are unaffected.
+
+4. Use and risk
+The software is provided as is, without additional warranties to the extent permitted by law. Only connect trusted devices, review files and permissions, and pause sharing before handling sensitive data. Do not install or use the software if you do not agree to these terms.
